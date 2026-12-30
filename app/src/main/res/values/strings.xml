@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Entrade AI</string>
+    <string name="app_subtitle">Theo dõi thị trường &amp; phân tích xu hướng (DNSE)</string>
+
+    <!-- Navigation -->
+    <string name="nav_market">Thị trường</string>
+    <string name="nav_scanner">Tín hiệu AI</string>
+    <string name="nav_watchlist">Theo dõi</string>
+    <string name="nav_assistant">Hỏi AI</string>
+
+    <!-- Notices & Disclaimers -->
+    <string name="ai_live_notice">Đang kết nối Gemini AI trực tiếp để phân tích dữ liệu kỹ thuật từ Entrade X (DNSE).</string>
+    <string name="ai_live_badge">Gemini AI</string>
+    <string name="ai_placeholder_badge">AI Mẫu (cũ)</string>
+    <string name="financial_disclaimer">Dữ liệu công khai từ Entrade X (DNSE). Mọi tín hiệu và phân tích AI chỉ mang tính chất tham khảo/giáo dục, không phải khuyến nghị đầu tư hay đặt lệnh thực.</string>
+
+    <!-- Actions -->
+    <string name="action_refresh">Làm mới</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_search_hint">Tìm mã CP (VD: FPT, SSI, HPG...)</string>
+    <string name="action_scan_uptrend">Quét xu hướng tăng</string>
+    <string name="action_analyze_ai">Phân tích điểm Mua / Bán</string>
+    <string name="action_save_report">Lưu báo cáo</string>
+    <string name="action_add_watchlist">Theo dõi</string>
+    <string name="action_remove_watchlist">Bỏ theo dõi</string>
+    <string name="action_set_alert">Đặt vùng giá cảnh báo</string>
+    <string name="action_send">Gửi</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_settings">Giao diện</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_confirm">Lưu</string>
+    <string name="action_delete">Xóa</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_market_hero">Biểu đồ nền thị trường chứng khoán Entrade X</string>
+    <string name="cd_scanner_hero">Biểu đồ nền quét tín hiệu xu hướng tăng</string>
+    <string name="cd_toggle_theme">Chuyển đổi giao diện sáng tối</string>
+    <string name="cd_refresh_market">Tải lại dữ liệu từ Entrade X</string>
+    <string name="cd_clear_search">Xóa từ khóa tìm kiếm</string>
+    <string name="cd_add_symbol">Thêm mã cổ phiếu vào danh sách theo dõi</string>
+    <string name="cd_stock_chart">Biểu đồ kỹ thuật giá cổ phiếu</string>
+    <string name="cd_back">Quay lại màn hình trước</string>
+    <string name="cd_send_message">Gửi câu hỏi tới trợ lý phân tích</string>
+    <string name="cd_delete_report">Xóa báo cáo phân tích đã lưu</string>
+</resources>

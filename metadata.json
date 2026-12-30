@@ -1,0 +1,6 @@
+{
+  "name": "Entrade AI",
+  "description": "Ứng dụng theo dõi thị trường cổ phiếu Việt Nam từ dữ liệu Entrade X (DNSE) tích hợp AI phân tích xu hướng mua/bán tham khảo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
